@@ -1,0 +1,6 @@
+aiohttp
+asyncio
+Flask
+flask-cors
+firebase_admin
+dotenv
